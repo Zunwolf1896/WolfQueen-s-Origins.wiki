@@ -1,1 +1,0 @@
-This section contains all information on the Server Rules

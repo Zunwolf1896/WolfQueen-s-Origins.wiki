@@ -1,4 +1,5 @@
 ## Rule 1: The End is banned
+
 The end is off limits. If you find a stronghold, you are free to loot it, turn it into a base, whatever, but lighting the portal to get to the End is a Bannable offence. 
 The main reason for this is that I am no longer allowing Elytra in the server, purely because it takes away from people who choose flying origins. If everyone can go grab an elytra, being able to fly is no longer a special thing. 
 Secondary reason is that the server has a limited storage space, and dimension chunks being loaded takes up space. Having hundreds of files of End chunks of nothingness void is a waste of space that I feel is better used on keeping track of people's Flan claims, the overworld and the Nether. 
